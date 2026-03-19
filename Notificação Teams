@@ -1,1 +1,29 @@
+🎯 Objetivo da Automação
+Esta automação foi desenvolvida para notificar automaticamente um canal do Microsoft Teams sempre que um novo documento é criado em um repositório de documentos do SharePoint.
+O objetivo é melhorar a comunicação interna e garantir que a equipe seja informada em tempo real sobre novos arquivos adicionados.
+
+🛠️ Tecnologias Utilizadas
+- Power Automate (Cloud Flow)
+- SharePoint Online
+- Microsoft Teams
+- Conector: Bot do Flow
+
+🔄 Como a Automação Funciona
+- O fluxo é disparado pelo gatilho:
+“Quando um arquivo é criado (somente propriedades)” no SharePoint.
+- O Power Automate captura:
+- Nome do arquivo
+- Caminho
+- Usuário que criou
+- Data e hora
+- A automação monta uma mensagem personalizada.
+- O fluxo envia uma notificação de feed no Microsoft Teams, usando o Bot do Flow.
+- A equipe recebe a notificação imediatamente no canal configurado
+
+📁 Arquitetura do Fluxo
+- Gatilho: SharePoint – Quando um arquivo é criado
+- Ação: Obter propriedades do arquivo
+- Ação: Postar mensagem em um chat ou canal no Teams
+- Destino:steakholders
+- Conteúdo da mensagem: Nome do arquivo + link 
 
